@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250"><defs>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15a595"/><stop offset="1" stop-color="#0a655c"/></linearGradient>
+<linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f6f65"/><stop offset="1" stop-color="#0f4a43"/></linearGradient>
+<linearGradient id="ng" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b7ea1"/><stop offset="1" stop-color="#1f4560"/></linearGradient>
+<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf7e"/><stop offset="1" stop-color="#b98c2f"/></linearGradient>
+<linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f3ef"/></linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="170%" height="190%"><feDropShadow dx="0" dy="9" stdDeviation="8" flood-color="#0f3d37" flood-opacity=".22"/></filter>
+</defs><circle cx="210" cy="125" r="106" fill="#e4f2ed"/><circle cx="210" cy="125" r="86" fill="#fff" opacity=".65"/>
+<g filter="url(#sh)" transform="translate(120 56)">
+  <rect x="14" y="120" width="26" height="10" rx="3" fill="#0f4a43"/><rect x="98" y="120" width="26" height="10" rx="3" fill="#0f4a43"/>
+  <rect width="138" height="126" rx="15" fill="url(#dg)"/>
+  <rect x="12" y="12" width="114" height="102" rx="9" fill="#0f4a43" stroke="#3a9b8d" stroke-width="2"/>
+  <circle cx="69" cy="63" r="33" fill="#0b3b36" stroke="url(#gg)" stroke-width="5"/>
+  <circle cx="69" cy="63" r="20" fill="#e4f2ed"/>
+  <g stroke="#b98c2f" stroke-width="4" stroke-linecap="round"><path d="M69 43v-14M69 83v14M49 63H35M89 63h14"/></g>
+  <circle cx="69" cy="63" r="7" fill="url(#gg)"/>
+  <circle cx="22" cy="22" r="3.5" fill="#7fc4b8"/><circle cx="116" cy="22" r="3.5" fill="#7fc4b8"/><circle cx="22" cy="104" r="3.5" fill="#7fc4b8"/><circle cx="116" cy="104" r="3.5" fill="#7fc4b8"/>
+</g>
+<g filter="url(#sh)" transform="translate(320 78)">
+  <circle r="33" fill="#fff" stroke="#ecdcae" stroke-width="5"/>
+  <g stroke="#cdbd95" stroke-width="2" stroke-linecap="round"><path d="M0-25v-4M0 25v4M-25 0h-4M25 0h4"/></g>
+  <path d="M0-17V0l12 8" fill="none" stroke="url(#gg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle r="3.5" fill="#b98c2f"/>
+</g>
+<g><rect x="73.9" y="196.0" width="44.199999999999996" height="9.35" fill="#b98c2f"/><ellipse cx="96" cy="205.35" rx="22.099999999999998" ry="7.6499999999999995" fill="#b98c2f"/><ellipse cx="96" cy="196.0" rx="22.099999999999998" ry="7.6499999999999995" fill="url(#gg)"/><rect x="73.9" y="186.65" width="44.199999999999996" height="9.35" fill="#b98c2f"/><ellipse cx="96" cy="196.0" rx="22.099999999999998" ry="7.6499999999999995" fill="#b98c2f"/><ellipse cx="96" cy="186.65" rx="22.099999999999998" ry="7.6499999999999995" fill="url(#gg)"/><text x="96" y="190.05" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="10.2" fill="#8a6417">₱</text></g>
+<path d="M300 176l22-20 16 12 28-30" fill="none" stroke="#0b8276" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M352 134l14 2-4 14z" fill="#0b8276"/>
+</svg>

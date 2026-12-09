@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+    <script src="frame-guard.js"></script>
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f75">
+  <title>Reports &amp; Advisories | Vbank (Mock-up)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="careers-page adv-page">
+  <header class="site-header careers-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Vbank home"><img src="assets/vbank-logo.png" alt="Vbank"></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#personal">Personal</a>
+        <a href="index.html#products">Products</a>
+        <a href="index.html#business">Business</a>
+        <a href="index.html#about">About Us</a>
+        <a href="careers.html">Careers</a>
+      </nav>
+      <a class="login-button" href="index.html#digital-banking">Login</a>
+    </div>
+  </header>
+
+  <main class="adv-main">
+    <div class="container">
+      <div class="adv-mockup-banner" role="note">
+        <b>Design mock-up for review.</b> All titles, dates and text below are sample placeholders. Replace them with Vbank's actual published advisories and reports before this page goes live.
+      </div>
+
+      <a class="careers-back-link" href="index.html#news">← Back to Vbank home</a>
+      <div class="adv-intro">
+        <p class="eyebrow">Stay informed</p>
+        <h1>Reports &amp; <em>Advisories</em></h1>
+        <p>Official announcements, advisories and reports from Vbank, all in one place.</p>
+      </div>
+
+      <div class="adv-filters" role="group" aria-label="Filter by type">
+        <button type="button" class="adv-chip is-active" data-filter="all">All</button>
+        <button type="button" class="adv-chip" data-filter="advisory">Advisories</button>
+        <button type="button" class="adv-chip" data-filter="announcement">Announcements</button>
+        <button type="button" class="adv-chip" data-filter="report">Reports</button>
+      </div>
+
+      <div class="adv-grid" id="adv-grid">
+        <article class="adv-card" data-type="advisory">
+          <div class="adv-card-top"><span class="news-tag news-tag-advisory">Advisory</span><span class="adv-sample">Sample</span></div>
+          <h2>Beware of phishing messages</h2>
+          <p>Template for a customer safety advisory: what to watch out for, what Vbank will never ask for, and who to call.</p>
+          <div class="adv-meta"><span>[Date]</span><span>Source: LinkedIn post</span></div>
+          <span class="adv-read">Read advisory →</span>
+        </article>
+        <article class="adv-card" data-type="advisory">
+          <div class="adv-card-top"><span class="news-tag news-tag-advisory">Advisory</span><span class="adv-sample">Sample</span></div>
+          <h2>Use only official Vbank channels</h2>
+          <p>Template reminding customers to verify phone numbers, email and social accounts before sharing any information.</p>
+          <div class="adv-meta"><span>[Date]</span><span>Source: Website</span></div>
+          <span class="adv-read">Read advisory →</span>
+        </article>
+        <article class="adv-card" data-type="announcement">
+          <div class="adv-card-top"><span class="news-tag news-tag-notice">Announcement</span><span class="adv-sample">Sample</span></div>
+          <h2>Service notice (e.g. schedule or maintenance)</h2>
+          <p>Template for service-related notices, such as schedule changes or planned maintenance, with the affected services and timing.</p>
+          <div class="adv-meta"><span>[Date]</span><span>Source: Facebook</span></div>
+          <span class="adv-read">Read announcement →</span>
+        </article>
+        <article class="adv-card" data-type="announcement">
+          <div class="adv-card-top"><span class="news-tag news-tag-update">Announcement</span><span class="adv-sample">Sample</span></div>
+          <h2>Product or promotion update</h2>
+          <p>Template for product news, including the 5% interest offer once the approved promotional photos and terms are ready.</p>
+          <div class="adv-meta"><span>[Date]</span><span>Source: LinkedIn post</span></div>
+          <span class="adv-read">Read announcement →</span>
+        </article>
+        <article class="adv-card" data-type="report">
+          <div class="adv-card-top"><span class="news-tag news-tag-careers">Report</span><span class="adv-sample">Sample</span></div>
+          <h2>Annual Report [Year]</h2>
+          <p>Link to the downloadable annual report (PDF), with file size and publication date.</p>
+          <div class="adv-meta"><span>[Date]</span><span>PDF · [size]</span></div>
+          <span class="adv-read">Download report →</span>
+        </article>
+        <article class="adv-card" data-type="report">
+          <div class="adv-card-top"><span class="news-tag news-tag-careers">Report</span><span class="adv-sample">Sample</span></div>
+          <h2>Audited Financial Statements [Year]</h2>
+          <p>Link to the audited financial statements and other required public disclosures.</p>
+          <div class="adv-meta"><span>[Date]</span><span>PDF · [size]</span></div>
+          <span class="adv-read">Download report →</span>
+        </article>
+      </div>
+      <p class="adv-empty" id="adv-empty" hidden>No items in this category yet.</p>
+
+      <section class="adv-channels" aria-labelledby="adv-channels-title">
+        <h2 id="adv-channels-title">Where Vbank publishes</h2>
+        <p>Advisories are posted on the website and the bank's official social channels. Links to be added once confirmed.</p>
+        <div class="adv-channel-row">
+          <span class="adv-channel">LinkedIn <small>[official page link]</small></span>
+          <span class="adv-channel">Facebook <small>[official page link]</small></span>
+          <span class="adv-channel">Website <small>vbank.ph</small></span>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="careers-simple-footer">
+    <div class="container">
+      <a href="index.html">Vbank home</a>
+      <span>© Vbank. All rights reserved.</span>
+      <a href="index.html#contact">Contact Us</a>
+    </div>
+  </footer>
+
+  <script src="advisories.js"></script>
+</body>
+</html>
